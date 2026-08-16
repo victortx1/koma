@@ -1,0 +1,1 @@
+Coloque sua logo em imagens/logo/logo.png. Se não existir, o site mostra KOMA Smash House.

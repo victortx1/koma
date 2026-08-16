@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FF6A00">
+  <meta name="description" content="Cardápio digital KOMA Smash House">
+<link rel="icon" type="image/png" href="imagens/logo/koma.jpg">
+<link rel="apple-touch-icon" href="imagens/logo/koma.jpg">
+  <title>KOMA Smash House</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <div class="brand">
+        <div class="brand__logo">
+          <img src="imagens/logo/koma.jpg" alt="KOMA Smash House" onerror="this.style.display='none'; this.nextElementSibling.hidden=false;">
+          <span class="brand__fallback" hidden>KOMA Smash House</span>
+        </div>
+        <div>
+          <h1>KOMA Smash House</h1>
+          <p>açaí e muito sabor.</p>
+        </div>
+      </div>
+      <div class="hero__info">
+        <span>📍 Av. Mal. Castelo Branco, 235 - Centro · Teixeira de Freitas - BA</span>
+        <span>🍔 Peça do seu jeito</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="menu-section container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CARDÁPIO</span>
+          <h2>Escolha seus favoritos</h2>
+        </div>
+        <span id="productCount" class="product-count"></span>
+      </div>
+
+      <nav id="categories" class="categories" aria-label="Categorias"></nav>
+      <div id="products" class="products" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <button id="cartBar" class="cart-bar" type="button" aria-label="Abrir carrinho">
+    <span class="cart-bar__left">🛒 <strong>Carrinho</strong> <span id="cartCount" class="cart-count">0</span></span>
+    <strong id="cartTotal">R$ 0,00</strong>
+  </button>
+
+  <a id="whatsappButton" class="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="product"></div>
+    <section class="modal__box modal__box--product" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+      <button class="modal__close" type="button" data-close="product" aria-label="Fechar">×</button>
+      <div id="modalProduct"></div>
+    </section>
+  </div>
+
+  <div id="cartModal" class="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="cart"></div>
+    <section class="modal__box modal__box--cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <button class="modal__close" type="button" data-close="cart" aria-label="Fechar">×</button>
+      <div class="modal__header">
+        <div>
+          <span class="eyebrow">SEU PEDIDO</span>
+          <h2 id="cartTitle">Carrinho</h2>
+        </div>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartSummary" class="cart-summary"></div>
+    </section>
+  </div>
+
+  <div id="checkoutModal" class="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="checkout"></div>
+    <section class="modal__box modal__box--checkout" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal__close" type="button" data-close="checkout" aria-label="Fechar">×</button>
+      <div id="checkoutContent"></div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
